@@ -30,6 +30,7 @@ h2{font-size:17px;font-weight:500;margin:0}
 .body p{margin:0}
 .entry+.entry{margin-top:18px}
 .entry h3{font-size:inherit;font-weight:400;margin:0}
+.entry .meta+p{margin-top:4px}
 .meta{color:var(--grey)}
 .note{color:var(--grey)}
 .group:not(:has(.entry)){display:none}
@@ -118,6 +119,11 @@ footer{margin-top:104px;font-size:14px;color:var(--faint)}
 <!-- Add a one-line description and the project link:
 <p>What it is and what you did.</p>
 <p><a href="https://...">Open KoBEM</a><span class="url"> example.com/kobem</span></p> -->
+</div>
+<div class="entry">
+<h3>EnergyPlus error interpreter</h3>
+<p class="meta">Personal project, a side project of KoBEM</p>
+<p>Reads EnergyPlus error files and explains in plain language what went wrong, whether the results can be used, and what to fix first. It combines rule-based classification of common messages with optional LLM interpretation tailored to the model.</p>
 </div>
 </div>
 </section>
